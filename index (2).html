@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viral Hook Timer Tool - Perfect Your First 3 Seconds</title>
+    <meta name="description" content="Create viral hooks for YouTube Shorts, Instagram Reels, and TikTok. Get perfect timing and hook suggestions for maximum retention.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Landing Section -->
+    <header class="landing-section">
+        <div class="container">
+            <h1>🎬 Viral Hook Timer Tool for Shorts & Reels</h1>
+            <p class="subtitle">
+                The first 3 seconds of your video determine everything. Studies show that 
+                <strong>65% of viewers</strong> decide whether to watch or scroll within the opening hook. 
+                This tool helps you craft the perfect opening line with precise timing for maximum retention.
+            </p>
+            <div class="benefits">
+                <div class="benefit-item">✅ Platform-specific timing</div>
+                <div class="benefit-item">✅ Proven viral hook templates</div>
+                <div class="benefit-item">✅ Instant retention tips</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tool Section -->
+    <main class="tool-section">
+        <div class="container">
+            <div class="tool-card">
+                <h2>Generate Your Viral Hook</h2>
+                
+                <!-- Input Form -->
+                <form id="hookForm" class="input-form">
+                    <div class="form-group">
+                        <label for="platform">Platform</label>
+                        <select id="platform" required>
+                            <option value="">Select Platform</option>
+                            <option value="youtube">YouTube Shorts</option>
+                            <option value="instagram">Instagram Reels</option>
+                            <option value="tiktok">TikTok</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contentType">Content Type</label>
+                        <select id="contentType" required>
+                            <option value="">Select Content Type</option>
+                            <option value="motivation">Motivation</option>
+                            <option value="emotional">Sad / Emotional</option>
+                            <option value="facts">Facts</option>
+                            <option value="horror">Horror</option>
+                            <option value="business">Business</option>
+                            <option value="storytelling">Storytelling</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="videoLength">Video Length</label>
+                        <select id="videoLength" required>
+                            <option value="">Select Video Length</option>
+                            <option value="15">15 seconds</option>
+                            <option value="30">30 seconds</option>
+                            <option value="60">60 seconds</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="generate-btn">Generate Viral Hook</button>
+                </form>
+
+                <!-- Results Section (Hidden by default) -->
+                <div id="results" class="results-section hidden">
+                    <div class="result-card">
+                        <h3>🎯 Your Hook Strategy</h3>
+                        
+                        <div class="timing-box">
+                            <div class="timing-label">Hook Timing Window</div>
+                            <div class="timing-value" id="hookTiming"></div>
+                            <div class="timing-note">This is your critical retention window</div>
+                        </div>
+
+                        <div class="hook-box">
+                            <div class="hook-label">🔥 Generated Viral Hook</div>
+                            <div class="hook-text" id="hookText"></div>
+                            <button class="copy-btn" id="copyBtn">
+                                <span id="copyIcon">📋</span> Copy Hook
+                            </button>
+                        </div>
+
+                        <div class="tips-box">
+                            <div class="tips-label">💡 Retention Tips</div>
+                            <ul class="tips-list" id="tipsList"></ul>
+                        </div>
+
+                        <div class="verdict">
+                            <span class="verdict-icon">✅</span>
+                            <span class="verdict-text">Strong Hook Potential</span>
+                        </div>
+
+                        <button class="reset-btn" id="resetBtn">Generate Another Hook</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Made for creators by creators 🎥 | No signup required | Works 100% offline</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
